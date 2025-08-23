@@ -1,73 +1,66 @@
 # 🚦 Traffic Data Analysis & Prediction
 
 ## 📌 Introduction  
-This project focuses on analyzing traffic data collected over a span of two months. Using **data visualization** and **machine learning models**, the goal is to uncover traffic patterns and build predictive models to better understand congestion and traffic flow.  
+This project focuses on analyzing traffic data collected over a span of two months. Using **data visualization** and **machine learning models**, the goal is to uncover traffic patterns and build predictive models to better understand situation and traffic density.  
 
----
 
 ## 🎯 Objectives  
 - Perform **exploratory data analysis (EDA)** on traffic data.  
-- Visualize patterns with **Matplotlib, Seaborn, and Plotly**.  
+- Visualize patterns with **Matplotlib, Seaborn, and Plotly**(mainly Plotly).  
 - Apply **feature preprocessing** (scaling, encoding).  
-- Train regression models (**Ridge, Lasso**) to predict traffic values.  
-- Evaluate model performance with appropriate metrics.  
+- Train regression models (**RandomForest Classifier**) to predict traffic values.  
+- Evaluate model performance with accuracy_score metrics.  
 
----
 
 ## 📂 Dataset  
 - **File Used**: `TrafficTwoMonth.csv`  
 - The dataset contains traffic-related information including:  
   - Hourly data  
-  - Vehicle counts (car, bus, truck, bike, etc.)  
+  - Vehicle counts (car, bus, truck, bike and total)  
   - Traffic situation categories  
-  - Other features relevant to congestion analysis  
+  - Other feature like Time of that particular date is present.  
 
----
 
 ## 🛠️ Tools & Libraries  
 - **Python**  
 - **Pandas & NumPy** → Data manipulation & analysis  
-- **Matplotlib & Seaborn** → Static visualizations  
+- **Matplotlib & Seaborn** → Normal visualizations  
 - **Plotly** → Interactive visualizations  
-- **Scikit-learn** → Data preprocessing, Ridge & Lasso regression, pipelines  
+- **Scikit-learn** → Data preprocessing, RandomForest Classifier, pipelines , ColumnTransformer  
 
----
 
 ## 🔎 Exploratory Data Analysis  
 - Initial data inspection (`head()`, `info()`, `describe()`)  
-- Traffic trend analysis across different hours and conditions  
+- Traffic trend analysis across different hours and dates  
 - Distribution plots for vehicle counts  
 - Interactive plots for comparative analysis  
 
----
 
 ## 📊 Visualizations  
-- Traffic patterns across hours of the day  
-- Count comparisons between different vehicle types  
-- Interactive line plots for traffic situations  
-- Overlay visualizations combining total traffic with breakdown by category  
+- Traffic patterns per weekend   
+- Count comparisons between different vehicle types   per Hour
+- Interactive hist plot for vehicles per hour for week days
+- Line plot for average vehicle per hour 
+- Visualizations combining total trafffic by category
+- Line plot for average vehicle accordance with the date of the month
 
----
 
 ## 🤖 Machine Learning Models  
 - **Preprocessing**:  
   - Standard scaling  
   - One-hot encoding for categorical features  
 - **Models Used**:  
-  - Ridge Regression  
-  - Lasso Regression  
+  - Random Forest Classifier
+     
 - **Evaluation**:  
-  - R² Score  
-  - Error analysis  
-
----
+  - Accuracy_score
+  - Classification_report
+      
 
 ## 📈 Results  
-- Regression models provide an estimation of traffic levels.  
-- Visualization highlights peak hours and congestion-prone conditions.  
-- Comparative analysis between models to determine effectiveness.  
+- RandomForest Classifier models provide an estimation of traffic levels.  
+- Visualization highlights peak hours and traffic conditions.  
 
----
 
 ## 📂 Project Structure  
 
