@@ -6,7 +6,7 @@ This project focuses on analyzing traffic data collected over a span of two mont
 
 ## 🎯 Objectives  
 - Perform **exploratory data analysis (EDA)** on traffic data.  
-- Visualize patterns with **Matplotlib, Seaborn, and Plotly**(mainly Plotly).  
+- Visualize patterns with **Matplotlib, Seaborn, and Plotly**.  
 - Apply **feature preprocessing** (scaling, encoding).  
 - Train regression models (**RandomForest Classifier**) to predict traffic values.  
 - Evaluate model performance with accuracy_score metrics.  
@@ -60,7 +60,4 @@ This project focuses on analyzing traffic data collected over a span of two mont
 ## 📈 Results  
 - RandomForest Classifier models provide an estimation of traffic levels.  
 - Visualization highlights peak hours and traffic conditions.  
-
-
-## 📂 Project Structure  
 
